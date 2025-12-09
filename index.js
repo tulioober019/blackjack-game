@@ -1,9 +1,9 @@
 // Setting card variables
-/*let firstCard = 10;
+let firstCard = 10;
 let secondCard = 4;
-let sum = firstCard + secondCard;*/
+// let sum = firstCard + secondCard;
 
-let cards = [10, 4];
+let cards = [firstCard, secondCard];
 let sum = cards[0] + cards[1];
 
 // Boolean variables
@@ -57,6 +57,9 @@ function newCard() {
 
     // Add card to the sum of total cards
     sum += card;
+
+    // Add card to deck
+    cards.push(card);
 
     // Determine blackjack condition
     renderGame();
